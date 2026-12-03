@@ -492,6 +492,84 @@ const RECORDS = [
 /* __RECORDS_INSERT_POINT__ */
 {
   type: "earnings",
+  date: "2026-12-02",
+  ticker: "NTSK",
+  company: "Netskope",
+  sector: "tech",
+  score: 72,
+  rec: "resonance",
+  dims: { quality: 31, marketread: 24, fundamentals: 17 },
+  compare: { revenueGrowth: 26.7, revenueGuidance: 24.8 },
+  business: {
+    plain: "Netskope 卖企业的云端安全网关：员工和程序上网、用 SaaS、连公司内网、调用 AI 工具时，流量先过它的云，在那里查身份、管权限、防数据外泄。网络和安全放在同一个平台上卖。",
+    howMakesMoney: "按年订阅收费，按用户数和模块计价，公司最看重 ARR（年化经常性收入）。产品分三块：安全服务边缘（上网网关、云应用管控、零信任内网访问、数据防泄漏），SD-WAN 网络，以及今年主推的 Skylight AI 安全。Skylight 按每次提示和回答计费，不按席位。流量跑在自建的私有云网络 NewEdge 上，所以每年要持续投机房。",
+    moat: "壁垒在两处。一是自建网络：流量走自己的机房，延迟和数据留在哪个国家都能自己控制，政府和大企业看重这一点。二是平台黏性：客户同时用的产品越多，替换就要把网络和安全策略一起换掉。风险是对手体量大得多，Zscaler、Palo Alto、思科、微软都在卖同类产品；公司仍在亏损，资产负债表上还有可转债。",
+    whatChanged: "上市后第五次财报，所有指引项目都超出。净新增 ARR 创纪录，ARR 增速止住下滑，大客户和多产品客户占比都在升。营业利润率大幅收窄，自由现金流本季转正，全年收入和利润率指引一起上调。同时换了 CFO，属计划内接班。代价是计费从多年预付改成按年收，长期递延收入和现金回款被推后。"
+  },
+  metrics: [
+    { label: "Q3 收入", value: "2.333 亿美元", sub: "同比 +26.7%、环比 +5.8%（自算）；公司指引 2.27 亿–2.29 亿，季前预期约 2.28 亿（Earnings Whispers）", tone: "beat", pct: 72 },
+    { label: "🔑 ARR", value: "9.60 亿美元", sub: "同比 +27%，上季也是 +27%；再往前三季是 +34%、+31%、+29%，本季止住下滑", tone: "up", pct: 65 },
+    { label: "🔑 净新增 ARR", value: "6100 万美元", sub: "创纪录，同比 +30%（公司口径）；上季 5400 万、一季度 3400 万（按 ARR 差自算）", tone: "beat", pct: 85 },
+    { label: "客户", value: "年付 10 万美元以上 1766 家", sub: "同比 +22%。净收入留存 114%，转述管理层说会留在 113%–115%。同时用 4 个以上产品的客户 61%，一年前 53%", tone: "up", pct: 65 },
+    { label: "剩余履约义务", value: "15 亿美元", sub: "同比 +42%，合同内未来账单 +87%（电话会要点栏）。计费改按年收，长期递延收入从 1 月底的 1.43 亿降到 1.13 亿", tone: "up", pct: 70 },
+    { label: "毛利率", value: "Non-GAAP 77%", sub: "上年 75%。GAAP 75%、上年 58%", tone: "up", pct: 68 },
+    { label: "营业利润率", value: "Non-GAAP −3%", sub: "公司指引约 −8%；上年 −15%、上季 −9%。GAAP −30%、上年 −243%，上年同期含上市时集中确认的股权激励 4.10 亿美元，本季 0.59 亿", tone: "beat", pct: 78 },
+    { label: "每股收益", value: "Non-GAAP −0.01 美元", sub: "指引 −0.03 至 −0.04，季前预期约 −0.03（Earnings Whispers）。GAAP −0.37，含可转债公允价值变动损失 8640 万美元", tone: "beat", pct: 75 },
+    { label: "🔑 现金流", value: "自由现金流 2510 万美元", sub: "利润率 11%、上年 6%。前三季合计 −6190 万，上年同期 +840 万，计费改按年收推后了回款。现金和有价证券 10.9 亿；可转债按公允价值计 7.65 亿", tone: "up", pct: 58 },
+    { label: "Q4 收入指引", value: "2.44 亿–2.46 亿美元", sub: "中点同比 +24.8%、环比 +5.0%（自算）。按 9 月全年指引倒推的四季度约 2.40 亿，这次上调约 500 万（自算）", tone: "flat", pct: 58 },
+    { label: "Q4 利润指引", value: "Non-GAAP 营业利润率 −2% 至 −3%", sub: "每股 −0.01 美元，按约 4.2 亿股", tone: "up", pct: 62 },
+    { label: "全年指引", value: "收入 8.99 亿–9.01 亿美元", sub: "同比 +26.9%（自算）。9 月给的是 8.88 亿–8.92 亿，3 月最初是 8.70 亿–8.76 亿。营业利润率约 −7%，原 −9%；毛利率约 76.7%；自由现金流率约 2%，没变", tone: "beat", pct: 75 },
+    { label: "股价反应", value: "+26.9%（盘中）", sub: "12/2 盘后发布，当晚 20:00 盘后报 31.68、+11.9%，同时段 ZS −1.5%、CRWD −0.3%。12/3 开 31.51、+11.3%，美东 13:14 报 35.94，高点 37.25，量已是 50 日均量 3.1 倍。同日量子加密警告带动网安普涨，CIBR +9.1%、ZS +15.7%。前高是 11/30 的 29.30", tone: "up", pct: 80 }
+  ],
+  management_highlights: [
+    "先标读法：本条写于 12/3 美东盘中，反应日还没收盘，股价反应是盘中快照。财务数字取自新闻稿（StockTitan 转载，含全部报表）。电话会取自 Motley Fool 实录，只读到前四成逐字稿；CFO 发言和问答只有摘要，标「转述」。",
+    "CEO Beri：所有指引项目都超出，净新增 ARR 创纪录。他把超预期归因于平台需求、销售执行和 Skylight AI 安全。",
+    "AI 安全：Beri 说 AI 安全产品的 ARR 环比大幅增长、好于预期，但没给金额。前 100 大单里约两成含 Skylight；客户走到概念验证阶段后，赢单率八成以上。",
+    "收费：转述，Skylight 按每次提示和回答计费，不按席位；Beri 把它称为原合同上的加购。三季度上线 AgentSkope 代理市场，他说那是明年的收入来源。",
+    "计费方式：转述，CFO Del Matto 说从多年预付改成按年计费会暂时推后现金回款，切换预计到下个财年年中结束。",
+    "区域：EMEA 收入 +35%、亚太 +34%、美洲 +21%（电话会要点栏）。转述，美洲新招的销售要 9 到 12 个月才完全上手，会延续到明年。",
+    "CFO 交接：Greg Kitchener 12/2 起任 CFO，接替 Drew Del Matto，属计划内接班；Del Matto 以顾问身份留到本财年结束。",
+    "联邦：转述，联邦业务是未来的增长方向，现在占比不大；公司已有 FedRAMP High 认证。",
+    "没读到的：AI 安全 ARR 金额、年付 100 万美元以上的客户数、总留存率和 cRPO，读到的材料里都没有。"
+  ],
+  narrative: {
+    summary: "所有指引项目都超出，净新增 ARR 创纪录，ARR 增速止跌，全年指引第三次上调。反应日恰逢量子加密警告带动网安普涨，涨幅里有一部分是板块的。",
+    consensus: "多头看三点。净新增 ARR 重新加速，大客户和多产品客户的占比都在升。AI 安全开始进大单，按调用量收费、不受席位数限制。利润率收窄得比指引快，自由现金流本季转正。",
+    divergence: "空头看三点。收入增速在往下走，四季度指引中点的同比低于本季。计费改按年收后，前三季自由现金流合计仍是负的，全年利润率只有个位数。公司还在亏损，股价越涨、可转债公允价值损失越大；对手体量大得多。",
+    signals: [
+      "板块普涨退潮后，能否守在 11/30 前高 29.30 之上，以及相对 ZS、CIBR 的强弱。",
+      "四季度净新增 ARR 能否继续同比增长，ARR 增速能否回升。",
+      "AI 安全 ARR 会不会单独披露，按调用量计费能否把净收入留存推出管理层给的区间。",
+      "计费切换结束前，经营现金流和递延收入的走势。",
+      "美洲销售团队上手后，美洲收入增速能否追上海外。",
+      "新 CFO 第一次给的 2028 财年指引。"
+    ]
+  },
+  accel: {
+    thisQ: "Q3 收入 2.333 亿美元、同比 +26.7%；ARR 同比增速与上季持平。",
+    nextQ: "Q4 收入指引中点 2.45 亿美元、同比 +24.8%（自算）；全年 +26.9%。",
+    direction: "按指引口径减速，ARR 增速止跌",
+    note: "口径说明三点。\n第一，按本站「下季指引对本季实际」，四季度指引中点的同比低于三季度实际，记为减速。\n第二，本季实际比指引中点高约 2.3%（自算）；同样幅度套到四季度，同比约 +27.7%，与本季持平。\n第三，订阅公司的收入跟着 ARR 走、滞后一两个季度。ARR 增速本季止跌、净新增创纪录，是比收入更早的信号。"
+  },
+  decision: {
+    stance: "数字和指引全面过关，净新增 ARR 重新加速；反应日混着板块普涨，先看板块退潮后能否守住前高",
+    risk: "AI 安全 ARR 公司未披露。年付 100 万美元以上的客户数、总留存率和 cRPO 本记录未取得。计费切换对全年现金流的影响无法量化。电话会的 CFO 发言和问答逐字稿未取得，只有摘要。四季度和全年的市场预期本记录未取得。12/3 的涨幅里财报和板块各占多少无法量化。"
+  },
+  sources: [
+    { type: "公司公告", label: "Netskope Q3 FY2027 新闻稿（GlobeNewswire，2026-12-02 盘后）", url: "https://www.globenewswire.com/news-release/2026/12/02/3414327/0/en/netskope-announces-strong-third-quarter-fiscal-2027-financial-results.html" },
+    { type: "公司公告", label: "同一新闻稿含完整报表（StockTitan 转载）", url: "https://www.stocktitan.net/news/NTSK/netskope-announces-strong-third-quarter-fiscal-2027-financial-kv0qgb92yudi.html" },
+    { type: "业绩会", label: "Motley Fool：Q3 FY2027 电话会实录", url: "https://www.fool.com/earnings/call-transcripts/2026/12/03/netskope-ntsk-q3-2027-earnings-call-transcript/" },
+    { type: "上季对照", label: "Q2 FY2027 新闻稿 · 本季指引和 9 月全年指引出处", url: "https://investors.netskope.com/news-releases/news-release-details/netskope-announces-strong-second-quarter-fiscal-2027-financial" },
+    { type: "历史口径", label: "Q4 FY2026 新闻稿（8-K 附件）· 上年四季度与全年收入", url: "https://www.sec.gov/Archives/edgar/data/2063196/000119312526102142/ck0002063196-ex99_1.htm" },
+    { type: "市场预期", label: "Earnings Whispers（经 finviz）：三季度季前预期", url: "https://finviz.com/news/427000/netskopes-rally-leaves-little-room-for-error-as-q3-tests-arr-reacceleration" },
+    { type: "市场反应", label: "Investing.com：量子加密警告带动网安股上涨", url: "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-on-quantum-encryption-warning-93CH-5064805" },
+    { type: "市场反应", label: "StockTitan：12/3 盘中直播，网安普涨与 NTSK 涨幅", url: "https://stocktitan.net/articles/stock-market-today-live-december-3-2026" }
+  ],
+  vic_notes: "本站第一条 NTSK 记录。下季对照四条：净新增 ARR 能否继续同比增长；ARR 增速能否回升；净收入留存是否守在管理层给的区间；全年自由现金流率是否兑现约 2%。",
+  outcome: "财报 12/2 美东盘后发布，当晚盘后 +11.9%。反应日 12/3 开 31.51、+11.3%，美东 13:14 报 35.94、+26.9%，尚未收盘。同日量子加密警告带动网安普涨，CIBR 盘中 +9.1%。"
+},
+{
+  type: "earnings",
   date: "2026-11-24",
   ticker: "DELL",
   company: "Dell Technologies",
@@ -14711,7 +14789,7 @@ const SECTOR_META = {
   materials:   "材料与资源",
   other:       "其他"
 };
-const TICKER_SECTOR = { ORCL:"tech", TTAN:"tech", LULU:"consumer", GWRE:"tech", IOT:"tech", ZS:"tech", PANW:"tech", HPE:"tech", PSNL:"healthcare",
+const TICKER_SECTOR = { NTSK:"tech", ORCL:"tech", TTAN:"tech", LULU:"consumer", GWRE:"tech", IOT:"tech", ZS:"tech", PANW:"tech", HPE:"tech", PSNL:"healthcare",
   MSFT:"tech", META:"tech", PRCH:"financials",
   SAP:"tech",
   APP:"tech", PLTR:"tech", ANET:"tech", CLS:"tech", APLD:"tech", DDOG:"tech", U:"tech", FROG:"tech", TWLO:"tech", ZETA:"tech", INTU:"tech", SNOW:"tech", MDB:"tech", GTLB:"tech", DELL:"tech", RBRK:"tech", IREN:"tech", S:"tech", OKTA:"tech", CRM:"tech", CRWD:"tech", PATH:"tech", BRZE:"tech",
